@@ -1,0 +1,20 @@
+# Open the menu, go through three tabs, save the screen at each, and come back to live view. Opens no rows.
+connect
+expect screen shooting
+snap shooting_before
+tab 80
+expect screen menu
+expect page 80
+snap menu_tab1
+key DOWN
+expect page 81
+snap menu_tab2
+key DOWN
+snap menu_tab3
+key UP
+key UP
+expect page 80
+key MENU
+expect screen shooting
+snap shooting_after
+handback

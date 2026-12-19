@@ -1,0 +1,1872 @@
+{
+ "om_usb": "U5f",
+ "camera": "E-M1X",
+ "firmware": "2.4",
+ "other_main_sha256": "7b0d72f88cfed079c6e3367a910856f9e4f69bc9e020f9c06d7ed0980bd66d3f",
+ "other_main_bytes": 27262912,
+ "base": "60021020",
+ "tally": {
+  "hook": {
+   "strong": 17,
+   "good": 3,
+   "lead": 6,
+   "several": 1,
+   "none": 15
+  },
+  "stock code om-usb calls or returns to": {
+   "strong": 45,
+   "good": 12,
+   "lead": 16,
+   "several": 3,
+   "none": 24
+  },
+  "memory": {
+   "strong": 24,
+   "good": 13,
+   "lead": 19,
+   "several": 0,
+   "none": 15
+  }
+ },
+ "rows": [
+  {
+   "ep7": "601169ED",
+   "kind": "hook",
+   "role": "key_guard",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60116C95",
+   "kind": "hook",
+   "role": "deliver",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60307A8C",
+   "kind": "hook",
+   "role": "picker limit",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60307ACA",
+   "kind": "hook",
+   "role": "picker decide",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6030A15F",
+   "kind": "hook",
+   "role": "picker force",
+   "grade": "lead",
+   "other": "603507AE",
+   "same": 14
+  },
+  {
+   "ep7": "6030B7F9",
+   "kind": "hook",
+   "role": "picker pace",
+   "grade": "strong",
+   "other": "60351F17",
+   "same": 30
+  },
+  {
+   "ep7": "6030BC67",
+   "kind": "hook",
+   "role": "live view size",
+   "grade": "strong",
+   "other": "603522DC",
+   "same": 30
+  },
+  {
+   "ep7": "60324F72",
+   "kind": "hook",
+   "role": "get_slot",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60324FA9",
+   "kind": "hook",
+   "role": "publish",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6032A1E5",
+   "kind": "hook",
+   "role": "adopt",
+   "grade": "strong",
+   "other": "603710A5",
+   "same": 30
+  },
+  {
+   "ep7": "60332FC9",
+   "kind": "hook",
+   "role": "joined",
+   "grade": "strong",
+   "other": "6037AC79",
+   "same": 20
+  },
+  {
+   "ep7": "603EC880",
+   "kind": "hook",
+   "role": "qualified JPEG close",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "603ECFE8",
+   "kind": "hook",
+   "role": "keep picture memory",
+   "grade": "lead",
+   "other": "60436C64",
+   "same": 14
+  },
+  {
+   "ep7": "6054D365",
+   "kind": "hook",
+   "role": "live view choice",
+   "grade": "lead",
+   "other": "6057705B",
+   "same": 7
+  },
+  {
+   "ep7": "6091E285",
+   "kind": "hook",
+   "role": "done313",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6091E41D",
+   "kind": "hook",
+   "role": "err341",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6091EDDA",
+   "kind": "hook",
+   "role": "record",
+   "grade": "strong",
+   "other": "609E68CF",
+   "same": 20
+  },
+  {
+   "ep7": "60BD806D",
+   "kind": "hook",
+   "role": "wifi",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60BD809E",
+   "kind": "hook",
+   "role": "wifi_error",
+   "grade": "strong",
+   "other": "61426E1F",
+   "same": 30
+  },
+  {
+   "ep7": "60BD80B4",
+   "kind": "hook",
+   "role": "wifi_set",
+   "grade": "strong",
+   "other": "61426E35",
+   "same": 30
+  },
+  {
+   "ep7": "60C409D0",
+   "kind": "hook",
+   "role": "register_live",
+   "grade": "several",
+   "other": null,
+   "same": 30,
+   "others": [
+    "614A68D8",
+    "614A6C99",
+    "614A6DDB",
+    "614A7119",
+    "614A72D1"
+   ]
+  },
+  {
+   "ep7": "60C45CB0",
+   "kind": "hook",
+   "role": "reset",
+   "grade": "strong",
+   "other": "614AD2ED",
+   "same": 30
+  },
+  {
+   "ep7": "60C45CC7",
+   "kind": "hook",
+   "role": "disconnect",
+   "grade": "strong",
+   "other": "614AD304",
+   "same": 30
+  },
+  {
+   "ep7": "60C45D43",
+   "kind": "hook",
+   "role": "dispatch",
+   "grade": "strong",
+   "other": "614AD38A",
+   "same": 20
+  },
+  {
+   "ep7": "60C45DAF",
+   "kind": "hook",
+   "role": "vendor",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60C45DDB",
+   "kind": "hook",
+   "role": "unknown",
+   "grade": "strong",
+   "other": "614AD422",
+   "same": 30
+  },
+  {
+   "ep7": "60C45E32",
+   "kind": "hook",
+   "role": "response",
+   "grade": "strong",
+   "other": "614AD479",
+   "same": 30
+  },
+  {
+   "ep7": "60C45E60",
+   "kind": "hook",
+   "role": "session",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60C46366",
+   "kind": "hook",
+   "role": "cancel",
+   "grade": "strong",
+   "other": "614AD9CC",
+   "same": 30
+  },
+  {
+   "ep7": "60C4B1A2",
+   "kind": "hook",
+   "role": "db_open",
+   "grade": "lead",
+   "other": "614B2AEB",
+   "same": 7
+  },
+  {
+   "ep7": "60C7F4B1",
+   "kind": "hook",
+   "role": "movp",
+   "grade": "good",
+   "other": "614D52C2",
+   "same": 14
+  },
+  {
+   "ep7": "60C7F4E3",
+   "kind": "hook",
+   "role": "movp_set",
+   "grade": "good",
+   "other": "614D52F4",
+   "same": 10
+  },
+  {
+   "ep7": "60C95E4A",
+   "kind": "hook",
+   "role": "unmount",
+   "grade": "strong",
+   "other": "60CD527E",
+   "same": 30
+  },
+  {
+   "ep7": "60CC6C83",
+   "kind": "hook",
+   "role": "app_init",
+   "grade": "strong",
+   "other": "60CE9431",
+   "same": 30
+  },
+  {
+   "ep7": "60CC6DA6",
+   "kind": "hook",
+   "role": "parent",
+   "grade": "good",
+   "other": "60CE9577",
+   "same": 10
+  },
+  {
+   "ep7": "60CD049B",
+   "kind": "hook",
+   "role": "connect",
+   "grade": "strong",
+   "other": "60CF0EF3",
+   "same": 20
+  },
+  {
+   "ep7": "60CF3893",
+   "kind": "hook",
+   "role": "lever shutdown",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CF5412",
+   "kind": "hook",
+   "role": "resume",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60DE2134",
+   "kind": "hook",
+   "role": "cursor",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60E0EE2E",
+   "kind": "hook",
+   "role": "rebind",
+   "grade": "lead",
+   "other": "60E66297",
+   "same": 30
+  },
+  {
+   "ep7": "60E0F23A",
+   "kind": "hook",
+   "role": "tab default",
+   "grade": "strong",
+   "other": "60E66B97",
+   "same": 30
+  },
+  {
+   "ep7": "60E0F2CB",
+   "kind": "hook",
+   "role": "tab selected",
+   "grade": "lead",
+   "other": "60E66C28",
+   "same": 30
+  },
+  {
+   "ep7": "60022319",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60022DB3",
+   "same": 30
+  },
+  {
+   "ep7": "600459B4",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "600438D0",
+   "same": 30
+  },
+  {
+   "ep7": "6005168D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6005161B",
+   "same": 30
+  },
+  {
+   "ep7": "60051762",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "600516F0",
+   "same": 30
+  },
+  {
+   "ep7": "60051873",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60051801",
+   "same": 30
+  },
+  {
+   "ep7": "60051A35",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60051993",
+   "same": 30
+  },
+  {
+   "ep7": "60116469",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6012A0B7",
+   "same": 30
+  },
+  {
+   "ep7": "6011650B",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6012A159",
+   "same": 30
+  },
+  {
+   "ep7": "601168ED",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6012AB58",
+   "same": 30
+  },
+  {
+   "ep7": "6011699D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6012AC4E",
+   "same": 30
+  },
+  {
+   "ep7": "601169F2",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "602AFA81",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "602E565F",
+   "same": 20
+  },
+  {
+   "ep7": "602CBC0A",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6030AF6F",
+   "same": 30
+  },
+  {
+   "ep7": "602CBC5D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6030AFC2",
+   "same": 30
+  },
+  {
+   "ep7": "602CC0FC",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "6030B461",
+   "same": 7
+  },
+  {
+   "ep7": "602CC6CF",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6030BA34",
+   "same": 30
+  },
+  {
+   "ep7": "60307A91",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60307A9E",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60307AD0",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6030A164",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "603507B3",
+   "same": 14
+  },
+  {
+   "ep7": "6030BC6D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "603522E2",
+   "same": 30
+  },
+  {
+   "ep7": "6030BD75",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "603523EA",
+   "same": 30
+  },
+  {
+   "ep7": "6032A1EB",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "603710AB",
+   "same": 30
+  },
+  {
+   "ep7": "603EC885",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "603ECFED",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "603ECFF1",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6054D36A",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60577060",
+   "same": 7
+  },
+  {
+   "ep7": "6054D378",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "6057706E",
+   "same": 7
+  },
+  {
+   "ep7": "6054DB39",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "6057794F",
+   "same": 20
+  },
+  {
+   "ep7": "60769994",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60834B45",
+   "same": 30
+  },
+  {
+   "ep7": "607699AE",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60834B5F",
+   "same": 30
+  },
+  {
+   "ep7": "6091E28D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6091E423",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6091EDE2",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "609E68D7",
+   "same": 20
+  },
+  {
+   "ep7": "6091EFC3",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "609E6ADE",
+   "same": 20
+  },
+  {
+   "ep7": "60BB37D3",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60CBCA5B",
+   "same": 30
+  },
+  {
+   "ep7": "60BD8072",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "61426DF3",
+   "same": 10
+  },
+  {
+   "ep7": "60BD80A5",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "61426E26",
+   "same": 30
+  },
+  {
+   "ep7": "60BD80BA",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "61426E3B",
+   "same": 30
+  },
+  {
+   "ep7": "60BD80D7",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "61426E58",
+   "same": 30
+  },
+  {
+   "ep7": "60BD9231",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "61426C74",
+   "same": 10
+  },
+  {
+   "ep7": "60C409D5",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "several",
+   "other": null,
+   "same": 30,
+   "others": [
+    "614A676B",
+    "614A68DD",
+    "614A6C9E",
+    "614A6DE0",
+    "614A711E",
+    "614A72D6"
+   ]
+  },
+  {
+   "ep7": "60C44BC3",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614ABC77",
+   "same": 30
+  },
+  {
+   "ep7": "60C4591E",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614ACF5B",
+   "same": 30
+  },
+  {
+   "ep7": "60C45A4E",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD08B",
+   "same": 30
+  },
+  {
+   "ep7": "60C45A77",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD0B4",
+   "same": 20
+  },
+  {
+   "ep7": "60C45A9E",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD0DB",
+   "same": 30
+  },
+  {
+   "ep7": "60C45CB7",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD2F4",
+   "same": 30
+  },
+  {
+   "ep7": "60C45CCE",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD30B",
+   "same": 30
+  },
+  {
+   "ep7": "60C45D49",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60C45DB4",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "614AD3FB",
+   "same": 10
+  },
+  {
+   "ep7": "60C45DE1",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD428",
+   "same": 30
+  },
+  {
+   "ep7": "60C45DE4",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD42B",
+   "same": 30
+  },
+  {
+   "ep7": "60C45E37",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60C45E66",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "614AD4B9",
+   "same": 10
+  },
+  {
+   "ep7": "60C46002",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD655",
+   "same": 30
+  },
+  {
+   "ep7": "60C4636D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AD9D3",
+   "same": 30
+  },
+  {
+   "ep7": "60C46BF8",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AE25E",
+   "same": 30
+  },
+  {
+   "ep7": "60C46C24",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AE28A",
+   "same": 30
+  },
+  {
+   "ep7": "60C46C38",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AE29E",
+   "same": 30
+  },
+  {
+   "ep7": "60C46E69",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "614AE518",
+   "same": 10
+  },
+  {
+   "ep7": "60C46E7B",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614AE52A",
+   "same": 30
+  },
+  {
+   "ep7": "60C4B1A7",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "614B2AF0",
+   "same": 7
+  },
+  {
+   "ep7": "60C7F4B7",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "614D52C8",
+   "same": 14
+  },
+  {
+   "ep7": "60C7F4E9",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "614D52FA",
+   "same": 10
+  },
+  {
+   "ep7": "60C7F537",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "614D5348",
+   "same": 20
+  },
+  {
+   "ep7": "60C95E51",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60CD5285",
+   "same": 30
+  },
+  {
+   "ep7": "60CC6C88",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60CE9436",
+   "same": 30
+  },
+  {
+   "ep7": "60CC6DAB",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "60CE957C",
+   "same": 10
+  },
+  {
+   "ep7": "60CC8979",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CC8AD3",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60CEB379",
+   "same": 30
+  },
+  {
+   "ep7": "60CC96CF",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "60CEEC2C",
+   "same": 10
+  },
+  {
+   "ep7": "60CC978B",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "60CEECE8",
+   "same": 10
+  },
+  {
+   "ep7": "60CCAA7E",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60CFCEC4",
+   "same": 7
+  },
+  {
+   "ep7": "60CCD5AE",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "60CEE011",
+   "same": 14
+  },
+  {
+   "ep7": "60CCF113",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "several",
+   "other": null,
+   "same": 10,
+   "others": [
+    "60CEF6A3",
+    "60CEF6C7"
+   ]
+  },
+  {
+   "ep7": "60CCF137",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60CEF6EB",
+   "same": 30
+  },
+  {
+   "ep7": "60CCF277",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CCF296",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CCF2B6",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CD04A1",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CD04AF",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CD20E9",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60CF2AEA",
+   "same": 7
+  },
+  {
+   "ep7": "60CD67E9",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CDA87D",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CE0AA2",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60D06121",
+   "same": 30
+  },
+  {
+   "ep7": "60CF389A",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CF5419",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CF5581",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60CFBC8A",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60D2403D",
+   "same": 20
+  },
+  {
+   "ep7": "60CFCBFC",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "60D24CA2",
+   "same": 14
+  },
+  {
+   "ep7": "60DD4B47",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60E18837",
+   "same": 30
+  },
+  {
+   "ep7": "60DE213A",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60E0EE34",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60E6629D",
+   "same": 30
+  },
+  {
+   "ep7": "60E0EE3F",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60E662A8",
+   "same": 30
+  },
+  {
+   "ep7": "60E0F23F",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "several",
+   "other": null,
+   "same": 10,
+   "others": [
+    "60E66B9C",
+    "60E66C30"
+   ]
+  },
+  {
+   "ep7": "60E0F2D1",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "lead",
+   "other": "60E66C2E",
+   "same": 30
+  },
+  {
+   "ep7": "60E4BE26",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "60E6EFE6",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "strong",
+   "other": "60ECAA5E",
+   "same": 30
+  },
+  {
+   "ep7": "60E6FD07",
+   "kind": "stock code om-usb calls or returns to",
+   "role": "",
+   "grade": "good",
+   "other": "60ECB717",
+   "same": 14
+  },
+  {
+   "ep7": "61B00000",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "61F9FF80",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620B5060",
+   "same": 30,
+   "agree": 1,
+   "near": -20
+  },
+  {
+   "ep7": "61FA7294",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "620BBA30",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "61FA7298",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "620BBA34",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "61FA73A8",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "620BBB34",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "61FA748C",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620BBC1C",
+   "same": 30,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "61FA8FD8",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620BD794",
+   "same": 14,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "61FA8FE0",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620BD79C",
+   "same": 14,
+   "agree": 1,
+   "near": 4
+  },
+  {
+   "ep7": "61FB0A38",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "620C2ABC",
+   "same": 10,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "61FB0A3C",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620C2AC0",
+   "same": 10,
+   "agree": 3,
+   "near": 4
+  },
+  {
+   "ep7": "61FB0AF8",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "620C2B34",
+   "same": 10,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "61FB0AFC",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620C2B34",
+   "same": 10,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "61FB2564",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "620C4720",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "61FB2578",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "620C4734",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "61FB257C",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "620C4738",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "61FB2938",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "620C4AFC",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "61FB2954",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "620C4B18",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "61FB3128",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "620C5310",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "61FC4318",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "620D866C",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "61FC4FB0",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "620D9450",
+   "same": 30,
+   "agree": 2,
+   "near": -4
+  },
+  {
+   "ep7": "62236EA8",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6224B4CE",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "62333A02",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "622F826C",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "623F834C",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "622F82BC",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "623F83FC",
+   "same": 30,
+   "agree": 2,
+   "near": -16
+  },
+  {
+   "ep7": "622F8304",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "623F8444",
+   "same": 30,
+   "agree": 1,
+   "near": 15
+  },
+  {
+   "ep7": "622F8B04",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "622F8C04",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "6233652C",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6258D928",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "62336BB4",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6258E024",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "62336BB6",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6258E026",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "62336BBC",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6258E02C",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "62336BC0",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6258E030",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "62337B94",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "6258F104",
+   "same": 30,
+   "agree": 3,
+   "near": 4
+  },
+  {
+   "ep7": "62337B98",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "6258F108",
+   "same": 30,
+   "agree": 3,
+   "near": 8
+  },
+  {
+   "ep7": "62337BAC",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "6258F11C",
+   "same": 30,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "62337BC8",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "6258F138",
+   "same": 30,
+   "agree": 2,
+   "near": 28
+  },
+  {
+   "ep7": "62338144",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6258F6B4",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "623387E8",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "623FAED4",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "6233B7D4",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "623FDF4C",
+   "same": 7,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "6233B804",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "623FDF74",
+   "same": 10,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "6233B820",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "623FDF88",
+   "same": 20,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "6233B844",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "623FDFAC",
+   "same": 10,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "6246684C",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "6253AE74",
+   "same": 7,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "6246A774",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "6253EE44",
+   "same": 20,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "6246AAA8",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "6253F18C",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "62509DE8",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "A269FE7C",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "A282873C",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "A269FE80",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "A2828740",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "A269FE94",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "A2828754",
+   "same": 20,
+   "agree": 1,
+   "near": 16
+  },
+  {
+   "ep7": "A269FED4",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "A269FEE8",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "A269FF28",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "A26A080A",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "A2829172",
+   "same": 30,
+   "agree": 2,
+   "near": 2
+  },
+  {
+   "ep7": "A26A367C",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "A282CB04",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "A26A465E",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "A282DC7E",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "A26A502A",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "A282E85E",
+   "same": 20,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "A272E420",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "A28BD8F8",
+   "same": 14,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "A2731034",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "A28C0954",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "AF89DBC0",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "AEE17BC0",
+   "same": 30,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "AF8C33C0",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "AEE3D3C0",
+   "same": 10,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "AF8E8BC0",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "AEE62BC0",
+   "same": 10,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "AF90E600",
+   "kind": "memory",
+   "role": "",
+   "grade": "strong",
+   "other": "AEE88600",
+   "same": 20,
+   "agree": 3,
+   "near": 0
+  },
+  {
+   "ep7": "AFA2E600",
+   "kind": "memory",
+   "role": "",
+   "grade": "lead",
+   "other": "AF0C8600",
+   "same": 30,
+   "agree": 1,
+   "near": 0
+  },
+  {
+   "ep7": "AFA6E600",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "AFCEC800",
+   "kind": "memory",
+   "role": "",
+   "grade": "good",
+   "other": "AF5E0000",
+   "same": 10,
+   "agree": 2,
+   "near": 0
+  },
+  {
+   "ep7": "AFD6FC00",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "AFDF3000",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "AFE76400",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "AFEF9800",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "AFF7CC00",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  },
+  {
+   "ep7": "AFFFA000",
+   "kind": "memory",
+   "role": "",
+   "grade": "none",
+   "other": null,
+   "same": 0
+  }
+ ]
+}

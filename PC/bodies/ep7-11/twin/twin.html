@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>om-usb</title>
+<link rel="stylesheet" href="/web/twin.css">
+</head>
+<body class="calm">
+<div class="bg"></div>
+
+<header class="top">
+  <div class="brand">
+    <div class="logo" aria-hidden="true"></div>
+    <div><h1>om-usb</h1><p id="linkLabel">Connecting&hellip;</p></div>
+  </div>
+  <section class="actions" aria-label="Camera">
+    <button class="primary" id="btnHold">Connect</button>
+    <button id="btnGetPhotos" disabled>Get photos <span class="badge" id="photoBadge" hidden></span></button>
+    <button id="btnLeave">Hand back</button>
+    <button id="btnStatus">Status</button>
+    <button class="danger" id="btnRecover">Recover</button>
+    <span class="busy-dot" id="busyDot" title="A command is on its way"></span>
+  </section>
+</header>
+
+<div class="handback-prompt" id="handbackPrompt" role="dialog" aria-label="Copy photos before handing back" hidden>
+  <span id="handbackPromptText"></span>
+  <div class="hp-actions">
+    <button class="primary mini" id="hbCopy">Copy &amp; hand back</button>
+    <button class="mini" id="hbSkip">Hand back without copying</button>
+    <button class="mini ghost" id="hbCancel">Cancel</button>
+  </div>
+</div>
+
+<div class="copy-banner" id="copyBanner" role="status" aria-live="polite" hidden>
+  <div class="copy-head">
+    <b id="copyTitle">Copying photos&hellip;</b>
+    <span id="copyCount"></span>
+  </div>
+  <div class="copy-bar"><i id="copyBarFill"></i></div>
+  <div class="copy-sub" id="copySub"></div>
+</div>
+
+<div class="alert-bar" id="alertBar" role="alert"><b id="alertTitle"></b><span id="alertText" title="Click for the full text"></span><button class="mini" id="alertAct" hidden>Status, then Release</button></div>
+<div class="shot-banner" id="shotBanner" role="status" hidden>
+  <a id="shotLink" target="_blank" title="Open the full-size thumbnail"><img id="shotThumb" alt="The photo just copied"></a>
+  <div class="shot-text">
+    <div class="shot-title"><span id="shotMark">Photos copied &#10003;</span> <span id="shotName"></span></div>
+    <div class="shot-line" id="shotGrade"></div>
+    <div class="shot-line back" id="shotBack"></div>
+    <div class="shot-line" id="shotFolder" hidden>Saved in <b id="shotFolderPath"></b> <button class="mini" id="shotFolderOpen">Open folder</button></div>
+  </div>
+  <button class="mini" id="shotClose" title="Hide">&#10005;</button>
+</div>
+
+<main class="grid">
+  <section class="stage back-panel" aria-label="The camera's screen">
+    <div id="liveNotice" role="status" aria-live="polite" hidden></div>
+    <div class="cam-wrap" id="backWrap">
+      <div id="backHost" class="svg-host"></div>
+      <div class="mirror" id="mirror">
+        <img id="frame" alt="The camera screen">
+        <div class="glass"></div>
+        <div class="mirror-label" id="mirrorLabel"></div>
+        <div class="mirror-note" id="mirrorNote"></div>
+        <div class="screen-cta" id="screenCta">
+          <button class="primary" id="ctaHold">Connect</button>
+          <span id="ctaText">The camera shows its USB (MTP) screen while the cable is in. Unplug it to use it as normal.</span>
+        </div>
+        <div class="rec-badge" id="recBadge" role="status" hidden></div>
+        <div class="screen-toast" id="screenToast"></div>
+      </div>
+    </div>
+    <div class="stage-bar mirror-meta">
+      <span class="readout"><i class="dot" id="liveDot"></i><span id="mirrorFps">&ndash;</span></span>
+      <span class="stage-tools">
+        <span class="lvmode" id="lvMode" hidden title="Display: Both screens = rear screen and PC; PC only = PC alone. Target: frame rate asked of the camera.">
+          <label>Display <select id="lvDisplay"><option value="both">Both screens</option><option value="pc">PC only</option></select></label>
+          <label>Target <select id="lvTarget"><option value="">Auto</option><option value="10" hidden>10</option><option value="15">15</option><option value="20" hidden>20</option><option value="25" hidden>25</option><option value="30">30</option></select></label>
+        </span>
+        <button class="mini toggle-btn off" id="notesToggle" title="Off: only commands, status and errors are saved. On: every live view picture and screen read too, for debugging. That is over 100 MB a minute. Your photos are not affected.">Detailed notes</button>
+        <button class="mini ghost" id="btnSnap" title="Save the current screen to the run folder">Save screen</button>
+      </span>
+      <span class="stage-sub"><span id="mirrorState"></span><span id="mirrorSeq"></span></span>
+    </div>
+  </section>
+
+  <aside class="side">
+    <section class="panel pad" id="pad" aria-label="Camera controls">
+      <div class="pad-main">
+        <button id="btnHalf" aria-keyshortcuts="H">Half press<small>hold to focus <kbd>H</kbd></small></button>
+        <button class="primary" id="btnShot">Take photo</button>
+      </div>
+      <div class="pad-keys">
+        <div class="pad-arrows">
+          <button data-key="UP" aria-label="Arrow up">&#9650;</button>
+          <button data-key="LEFT" aria-label="Arrow left">&#9664;</button>
+          <button data-key="OK">OK</button>
+          <button data-key="RIGHT" aria-label="Arrow right">&#9654;</button>
+          <button data-key="DOWN" aria-label="Arrow down">&#9660;</button>
+        </div>
+        <div class="pad-names">
+          <button data-key="MENU">Menu <kbd>M</kbd></button>
+          <button data-key="INFO">Info <kbd>I</kbd></button>
+          <button data-key="AEL">AEL <kbd>A</kbd></button>
+          <button data-key="FN">Fn <kbd>F</kbd></button>
+        </div>
+      </div>
+      <div class="pad-dials">
+        <span>Front dial</span><button data-dial="front" data-step="-1" aria-label="Front dial left">&#8722;</button><button data-dial="front" data-step="1" aria-label="Front dial right">+</button>
+        <span>Rear dial</span><button data-dial="rear" data-step="-1" aria-label="Rear dial left">&#8722;</button><button data-dial="rear" data-step="1" aria-label="Rear dial right">+</button>
+      </div>
+      <p class="pad-hint" id="padHint" role="status"></p>
+    </section>
+    <section class="panel top-panel">
+      <div class="panel-head"><h2>Top</h2><span class="hint" id="topHint" title="Quick click takes a photo"></span></div>
+      <div id="topHost" class="svg-host"></div>
+    </section>
+
+    <section class="cards">
+      <div class="card hold" id="cardHold">
+        <h3>Session</h3>
+        <div class="big"><span class="lock" id="holdIcon">&#9711;</span><span id="holdText">Not checked</span></div>
+        <div class="sub" id="holdSub">&nbsp;</div>
+      </div>
+      <div class="card screen" id="cardScreen">
+        <h3>Screen</h3>
+        <div class="big"><span class="screen-id" id="screenId">----</span><span class="kind" id="screenKind">?</span></div>
+        <div class="sub" id="screenName">&nbsp;</div>
+      </div>
+      <div class="card photo wide" id="cardPhoto">
+        <h3 title="Photos taken in this session from the PC or camera body">Photos
+          <button class="mini primary" id="cardGetPhotos" hidden>Get photos</button></h3>
+        <div class="photo-queue" id="photoQueue" hidden></div>
+        <img class="photo-thumb" id="photoThumb" alt="" hidden>
+        <div class="reason none" id="photoText">No photos yet</div>
+        <ul class="files" id="photoFiles"></ul>
+      </div>
+      <div class="card expo wide" id="cardExpo">
+        <h3>Settings <span class="hint" id="expoNote"></span>
+          <button class="mini ghost" id="btnReadSettings">Read all</button></h3>
+        <div class="expo-grid" id="expoGrid"></div>
+        <div class="writes expoPick" id="expoPick">
+          <div class="w"><span>Mode</span><span class="seg" id="modeSeg"></span></div>
+          <div class="w"><span>Aperture</span><select id="sel3" data-sid="3"></select></div>
+          <div class="w"><span>Shutter</span><select id="sel4" data-sid="4"></select></div>
+          <div class="w"><span>ISO</span><select id="sel6" data-sid="6"></select></div>
+          <div class="hint" id="expoPickNote"></div>
+        </div>
+      </div>
+      <div class="card refusal wide" id="cardRefusal">
+        <h3>Last refusal</h3>
+        <div class="reason none" id="refusalText">None yet</div>
+        <div class="meta" id="refusalMeta"></div>
+      </div>
+    </section>
+  </aside>
+</main>
+
+<details class="drawer" id="drawer">
+  <summary>Details</summary>
+  <div class="drawer-body">
+    <div class="drawer-row">
+      <div class="pipe" id="pipe" title="Every command travels this path and back">
+        <div class="node" data-n="0"><b>twin.html</b><i>this page</i></div>
+        <div class="wire"><span class="pulse"></span></div>
+        <div class="node" data-n="1"><b>ep7twin</b><i>engine</i></div>
+        <div class="wire"><span class="pulse"></span></div>
+        <div class="node" data-n="2"><b id="pipeHelper">ep7live1.py</b><i id="pipeHelperSub">helper</i></div>
+        <div class="wire"><span class="pulse"></span></div>
+        <div class="node cam" data-n="3" id="pipeCam"><b>Camera</b><i id="pipeCamSub">camera</i></div>
+        <span class="lat" id="latency">&ndash; ms</span>
+      </div>
+      <div class="caps" id="caps"></div>
+    </div>
+    <div class="keys-legend view-options"><span>Picture</span><button class="mini toggle-btn off" id="lvToggle" hidden title="Live picture under the camera's screen overlay on the shooting screen.">Live view</button><button class="mini toggle-btn off" id="watchToggle" hidden title="Continuous live view stream. Camera buttons and PC work together.">Watch</button><button class="mini toggle-btn" id="mirrorToggle" title="Show the camera's own screen overlay while connected">Overlay</button></div>
+    <div class="keys-legend">
+      <span><kbd>&larr;</kbd><kbd>&uarr;</kbd><kbd>&rarr;</kbd><kbd>&darr;</kbd> arrows</span>
+      <span><kbd>Enter</kbd> OK</span><span id="legendMenu"><kbd>M</kbd> Menu</span><span><kbd>I</kbd> Info</span><span><kbd>H</kbd> Half press (hold)</span>
+      <span><kbd>P</kbd> Play</span><span id="legendAelFn"><kbd>A</kbd> AEL <kbd>F</kbd> Fn</span>
+      <span><kbd>[</kbd><kbd>]</kbd> front dial</span>
+      <span><kbd>,</kbd><kbd>.</kbd> rear dial</span>
+      <span>Camera buttons and PC work together. Click a button to tap it; hold it to keep it pressed.</span>
+    </div>
+    <section class="panel runner">
+      <div class="panel-head"><h2>Scripts</h2><span class="hint" title="Every run is saved with a step log and pictures"></span></div>
+      <div class="runner-body">
+        <div class="runner-bar">
+          <select id="scriptSel"></select>
+          <label class="hint">&times; <input type="number" id="repeat" min="1" max="100" value="1"></label>
+          <button class="primary" id="btnRun">Run</button>
+          <span class="hint" id="scriptNote"></span>
+        </div>
+        <div class="progress"><i id="runProg"></i></div>
+        <div class="tally" id="tally"></div>
+        <ol class="steps" id="steps"></ol>
+        <div class="run-result" id="runResult"></div>
+      </div>
+    </section>
+    <section class="panel log">
+      <div class="panel-head"><h2>Log</h2><span class="hint" id="logCount"></span></div>
+      <ul class="log-list" id="log"></ul>
+    </section>
+  </div>
+</details>
+
+<div class="tip" id="tip"></div>
+<div id="frontHost" hidden></div>
+
+<script src="/cs/js07.js"></script>
+<script src="/web/twin.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# One photo from the PC, copied and checked. Takes a real photo on a real camera.
+connect
+expect screen shooting
+shot
+get_photos
+handback

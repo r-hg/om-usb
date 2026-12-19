@@ -1,0 +1,238 @@
+{
+  "reachable": [
+    {
+      "id": 10003,
+      "label": "Reset",
+      "page": 80,
+      "page_title": "Shooting Menu 1",
+      "category": "reset",
+      "reason": "Opens Reset Scope (Full / Basic) confirmation dialog (screen 8/133), wiping camera settings."
+    },
+    {
+      "id": 3252,
+      "label": "Edit",
+      "page": 83,
+      "page_title": "Playback Menu",
+      "category": "card_write",
+      "reason": "Opens Playback Edit (screen 8/131, RAW Data Edit / JPEG Edit / Overlay), writing new image files and modifying the card database."
+    },
+    {
+      "id": 3239,
+      "label": "Print Order",
+      "page": 83,
+      "page_title": "Playback Menu",
+      "category": "card_write",
+      "reason": "Opens Print Order (screen 8/138), writing DPOF print-order files onto the SD card."
+    },
+    {
+      "id": 3321,
+      "label": "Reset Protect",
+      "page": 83,
+      "page_title": "Playback Menu",
+      "category": "card_erase_flags",
+      "reason": "Opens Reset Protect confirmation (screen 8/132, Yes / No), removing write-protection flags from all images on the card."
+    },
+    {
+      "id": 3554,
+      "label": "Reset share Order",
+      "page": 83,
+      "page_title": "Playback Menu",
+      "category": "card_erase_flags",
+      "reason": "Opens Reset share Order confirmation (screen 8/167, Yes / No), clearing share-order metadata across all images on the card."
+    },
+    {
+      "id": 3551,
+      "label": "Device Connection",
+      "page": 83,
+      "page_title": "Playback Menu",
+      "category": "wifi_bt_pairing",
+      "reason": "Opens Device Connection (screen 8/134), initiating Wi-Fi/Bluetooth smartphone pairing and changing radio/connection mode."
+    },
+    {
+      "id": 5099,
+      "label": "Card Setup",
+      "page": 86,
+      "page_title": "Setup Menu",
+      "category": "card_format_erase",
+      "reason": "Opens Card Setup (All Erase / Format, screens 8/3, 8/4, 8/6 via 0x60ddc486), formatting the SD card or erasing all images."
+    },
+    {
+      "id": 5008,
+      "label": "Wi-Fi/Bluetooth Settings",
+      "page": 86,
+      "page_title": "Setup Menu",
+      "category": "wifi_bt_gateway",
+      "reason": "Opens Wi-Fi/Bluetooth Settings subpage (page 69, 2CNL 97) containing wireless radio, pairing, password, and connection reset controls."
+    },
+    {
+      "id": 3290,
+      "label": "Firmware",
+      "page": 86,
+      "page_title": "Setup Menu",
+      "category": "firmware_service",
+      "reason": "Opens Firmware version screen (screen 8/129), which is the gateway to hidden Service/Factory mode and firmware update state."
+    },
+    {
+      "id": 269,
+      "label": "Overlay",
+      "page": 29,
+      "page_title": "Multiple Exposure",
+      "category": "card_write",
+      "reason": "Multiple Exposure Overlay (inline On -> OK opens screen 16/0), reading card RAW files and writing a composited image to the card."
+    },
+    {
+      "id": 82,
+      "label": "USB Mode",
+      "page": 92,
+      "page_title": "C2. Disp/Beep/PC",
+      "category": "usb_control_break",
+      "reason": "Opens USB Mode inline picker (Auto / Storage / MTP); switching away from Auto/MTP breaks PC live-USB control."
+    },
+    {
+      "id": 21,
+      "label": "File Name",
+      "page": 101,
+      "page_title": "G. Record",
+      "category": "card_naming_reset",
+      "reason": "Opens File Name inline picker (Auto / Reset); choosing Reset resets DCF numbering and can desync card/runner photo tracking."
+    },
+    {
+      "id": 3320,
+      "label": "Edit Filename",
+      "page": 101,
+      "page_title": "G. Record",
+      "category": "card_naming_write",
+      "reason": "Opens Edit Filename (sRGB / AdobeRGB -> screens 8/94, 8/95), changing the DCF filename prefix expected by PC tools."
+    },
+    {
+      "id": 3254,
+      "label": "Pixel Mapping",
+      "page": 104,
+      "page_title": "H. Utility",
+      "category": "pixel_mapping",
+      "reason": "Opens Pixel Mapping inline confirmation ('Start' -> screen 3/8), running sensor defect remapping and writing calibration flash."
+    },
+    {
+      "id": 3420,
+      "label": "Level Adjust",
+      "page": 104,
+      "page_title": "H. Utility",
+      "category": "calibration_write",
+      "reason": "Opens Level Adjust (screen 8/105, Reset / Adjust), overwriting or resetting the camera's 2-axis spirit-level calibration."
+    },
+    {
+      "id": 564,
+      "label": "Wireless Functions",
+      "page": 69,
+      "page_title": "Wi-Fi/Bluetooth Settings",
+      "category": "wifi_bt_radio",
+      "reason": "Opens Wireless Functions (screen 8/166, On / Off), toggling camera Wi-Fi/wireless subsystem."
+    },
+    {
+      "id": 1642,
+      "label": "Bluetooth",
+      "page": 69,
+      "page_title": "Wi-Fi/Bluetooth Settings",
+      "category": "wifi_bt_pairing",
+      "reason": "Opens Bluetooth settings (screen 8/459, Off / On (BT)), altering Bluetooth pairing/standby state."
+    },
+    {
+      "id": 1688,
+      "label": "Auto Share Order",
+      "page": 69,
+      "page_title": "Wi-Fi/Bluetooth Settings",
+      "category": "wifi_bt_card_write",
+      "reason": "Opens Auto Share Order (screen 8/460, Off / On), enabling automatic wireless share tagging on captured images."
+    },
+    {
+      "id": 1463,
+      "label": "Power-off Standby",
+      "page": 69,
+      "page_title": "Wi-Fi/Bluetooth Settings",
+      "category": "wifi_bt_radio",
+      "reason": "Opens Power-off Standby (screen 8/454, Select / Off / On), enabling background Wi-Fi/BT transfer during power-off."
+    },
+    {
+      "id": 5029,
+      "label": "Connection Password",
+      "page": 69,
+      "page_title": "Wi-Fi/Bluetooth Settings",
+      "category": "wifi_bt_pairing",
+      "reason": "Opens Connection Password (screen 8/169), viewing or resetting Wi-Fi pairing credentials."
+    },
+    {
+      "id": 5030,
+      "label": "Reset Settings",
+      "page": 69,
+      "page_title": "Wi-Fi/Bluetooth Settings",
+      "category": "wifi_bt_reset",
+      "reason": "Opens Wi-Fi/Bluetooth Reset Settings confirmation (screen 8/168, Yes / No), wiping all wireless pairing and connection settings."
+    },
+    {
+      "id": 861,
+      "label": "Run test script",
+      "page": 6000,
+      "page_title": "Focus Tools",
+      "category": "test_script_exec",
+      "reason": "Custom Focus Tools row 'Run test script' (inline Off / On); arms/triggers firmware test script execution."
+    },
+    {
+      "id": 3270,
+      "label": "Slideshow",
+      "page": 83,
+      "page_title": "Playback Menu",
+      "category": "no_way_back",
+      "reason": "Opens the Slideshow page (screen 1202). The PC cannot close it, only a person at the camera can."
+    }
+  ],
+  "dormant_and_service": [
+    {
+      "id": 5093,
+      "label": "Assign to Custom Mode",
+      "page": 121,
+      "page_title": null,
+      "category": "custom_mode_write",
+      "reason": "Dormant multi-body row (2CNL 128 -> 2CNL 2 -> C1/C2/C3); overwrites stored Custom Mode banks."
+    },
+    {
+      "id": 5094,
+      "label": "Recall from Custom Mode",
+      "page": 121,
+      "page_title": null,
+      "category": "reset",
+      "reason": "Dormant multi-body row (2CNL 128 -> 2CNL 3 -> C1/C2/C3); bulk-overwrites active camera settings from a Custom Mode bank."
+    },
+    {
+      "id": 3493,
+      "label": "Accessory Share",
+      "page": 85,
+      "page_title": null,
+      "category": "wifi_bt_pairing",
+      "reason": "Hidden Accessory Port tab (page 85, absent from E-P7 tab lists 0x6114de64/76); leads to Bluetooth Address List / New Pairing (3500, 3502)."
+    },
+    {
+      "id": 3494,
+      "label": "Accessory Album",
+      "page": 85,
+      "page_title": null,
+      "category": "card_format_erase",
+      "reason": "Hidden Accessory Port tab (page 85); leads to Copy All (3508), Album Mem. Setup [All Erase / Format Album] (3507), and Delete (3506)."
+    },
+    {
+      "id": null,
+      "label": "SsDebugMenuColor (HSM ss=10)",
+      "page": null,
+      "page_title": null,
+      "category": "factory_service",
+      "reason": "Internal debug/service HSM sub-machine (descriptor 0x611a0198, 4 states); must be blocked if ever observed."
+    },
+    {
+      "id": null,
+      "label": "Firmware Update confirmation dialogs (vk=55 vp=14..17)",
+      "page": null,
+      "page_title": null,
+      "category": "firmware_update",
+      "reason": "Firmware Update ('Yes') confirmation screens in vk=55 table 0x611b3924; flashes camera NAND."
+    }
+  ]
+}

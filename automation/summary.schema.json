@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Script report (summary.json)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "script",
+    "target",
+    "caps",
+    "repeat",
+    "passed",
+    "ran",
+    "tally",
+    "stopped",
+    "notes",
+    "folder"
+  ],
+  "properties": {
+    "script": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target": {
+      "type": "string",
+      "minLength": 1
+    },
+    "caps": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "passed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ran": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "tally": {
+      "type": "object",
+      "patternProperties": {
+        "^[1-9][0-9]*$": {
+          "enum": [
+            "PASS",
+            "FAIL",
+            "STOP"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "stopped": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "folder": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "description": "One completed runner invocation with a positive repeat count. A valid report can represent a failure. Also check the process exit status, requested script and target, counts, tally, notes and step evidence."
+}

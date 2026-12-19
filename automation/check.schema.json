@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "check_mock.py stdout",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "ok",
+    "mode",
+    "stage"
+  ],
+  "properties": {
+    "ok": {
+      "type": "boolean"
+    },
+    "mode": {
+      "const": "mock"
+    },
+    "stage": {
+      "enum": [
+        "setup",
+        "check",
+        "parse",
+        "run",
+        "grade",
+        "web",
+        "complete"
+      ]
+    },
+    "root": {
+      "type": "string",
+      "minLength": 1
+    },
+    "passed": {
+      "const": 3
+    },
+    "steps": {
+      "const": 15
+    },
+    "summary": {
+      "type": "string",
+      "minLength": 1
+    },
+    "web": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "error": {
+      "type": "string"
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "ok": {
+          "const": true
+        },
+        "stage": {
+          "const": "complete"
+        }
+      },
+      "required": [
+        "root",
+        "passed",
+        "steps",
+        "summary"
+      ],
+      "not": {
+        "required": [
+          "error"
+        ]
+      }
+    },
+    {
+      "properties": {
+        "ok": {
+          "const": false
+        },
+        "stage": {
+          "not": {
+            "const": "complete"
+          }
+        }
+      },
+      "required": [
+        "error"
+      ]
+    }
+  ]
+}

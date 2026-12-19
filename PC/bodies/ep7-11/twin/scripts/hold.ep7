@@ -1,0 +1,5 @@
+connect
+expect screen shooting
+key INFO
+expect screen shooting
+handback

@@ -1,0 +1,6 @@
+# Published SHA-256 values cover exact working-tree bytes. Preserve all line endings.
+* -text
+*.json -text
+*.csv -text
+*.exe binary
+SHA256SUMS -text

@@ -1,0 +1,38 @@
+# Every button om-usb offers, on the shooting screen, then the six menu tabs. The dials go one step and back. Takes no photo.
+connect
+expect screen shooting 6
+status
+key INFO
+wait 600
+key INFO
+wait 600
+key INFO
+wait 600
+half 800
+expect screen shooting
+key AEL
+wait 500
+key AEL
+expect screen shooting
+dial front +1
+dial front -1
+dial rear +1
+dial rear -1
+expect screen shooting
+key FN
+wait 1500
+key S1
+expect screen shooting 6
+key OK
+wait 1500
+key S1
+expect screen shooting 6
+tab 80
+tab 81
+tab 82
+tab 83
+tab 84
+tab 86
+key MENU
+expect screen shooting 6
+handback

@@ -1,0 +1,111 @@
+{
+ "official_main_sha256": "5dd9af164b4590c7e82f6905c919b3cc450bb58f2d5742ab2a0e3a4eb2e26190",
+ "about": "Places in om-usb U5f that load_order.py asks about and the camera has answered. Each pair is [where our code is, where it goes]. A changed jump is asked about again.",
+ "reviewed": [
+  {
+   "site": "60038F8C",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60038F8C","607E31D1"],
+    ["6004BE78","60CCF2B6"],
+    ["607E110D","60F1669E"],
+    ["607E112B","60F16864"],
+    ["607E1155","60F16704"],
+    ["607E1287","60F1681A"],
+    ["607E197D","60CFCBFC"],
+    ["607E2DBD","60CCAA7E"],
+    ["607E2E88","60CCD5AE"],
+    ["607E3013","60CCF277"],
+    ["607E31DB","60BB37D3"],
+    ["607E327C","60CFCBFC"],
+    ["607E34D9","60CFCBFC"],
+    ["607E3550","60C46E69"],
+    ["607E37A5","60C46C38"]
+   ]
+  },
+  {
+   "site": "601169ED",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["601169ED","607E30C2"]
+   ]
+  },
+  {
+   "site": "60116C96",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60116C95","607DA46C"]
+   ]
+  },
+  {
+   "site": "60307A8C",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60307A8C","607DB2F0"]
+   ]
+  },
+  {
+   "site": "60307ACA",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60307ACA","607DB329"]
+   ]
+  },
+  {
+   "site": "6030A15F",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["6030A15F","607DB2CF"]
+   ]
+  },
+  {
+   "site": "6030B7F9",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["6030B7F9","607DB90F"]
+   ]
+  },
+  {
+   "site": "6030BC67",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["6030BC67","607E665E"]
+   ]
+  },
+  {
+   "site": "60324F72",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60324F72","607DA1F4"]
+   ]
+  },
+  {
+   "site": "60324FAA",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60324FA9","607E6699"]
+   ]
+  },
+  {
+   "site": "6032A1E5",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["6032A1E5","607E650E"]
+   ]
+  },
+  {
+   "site": "60332FC9",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["60332FC9","607E66C7"]
+   ]
+  },
+  {
+   "site": "603EC880",
+   "why": "Clean start-ups on an E-P7 with this in place: U5a 5 of 5, U5e 2 of 2, U5f 2 of 2",
+   "reaches": [
+    ["603EC880","607D87A8"]
+   ]
+  }
+ ]
+}

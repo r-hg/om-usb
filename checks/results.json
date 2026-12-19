@@ -1,0 +1,21 @@
+{
+  "project": "om-usb",
+  "release": "U5f",
+  "version": "1.0",
+  "license": "Apache-2.0",
+  "firmware": {
+    "release": "U5f",
+    "marker": "553B",
+    "protocol": 2,
+    "stock_main": "5dd9af164b4590c7e82f6905c919b3cc450bb58f2d5742ab2a0e3a4eb2e26190",
+    "main": "06bede5cb480c15456a73e118e6941cbee12b1082745999e0df555a0326c3649",
+    "package": "6f993ae44366cbcb145e733733fd2c5497a8b3b55c4ece54ac3edac316fd6f7b",
+    "ledger": "f4df6210be81b55b0093dda5fdf8d57aa1e0d2ac9e2e30ef880133ff4decd76d",
+    "pieces": 207,
+    "bytes_changed": 15575
+  },
+  "PC": {
+    "bridge": "a2a4adaac41df1b4872fcbea4009d3cabab054082af007da71c56acc80d11e2b"
+  },
+  "camera": "18 Dec 2026, one E-P7 on Windows 11: see docs/CAMERA-ACCEPTANCE.md"
+}

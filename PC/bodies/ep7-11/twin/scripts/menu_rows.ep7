@@ -1,0 +1,6 @@
+# Opens every named menu row and leaves it again. Chooses nothing. Blocked rows are passed over.
+connect
+expect screen shooting 6
+walk open
+expect screen shooting 6
+handback

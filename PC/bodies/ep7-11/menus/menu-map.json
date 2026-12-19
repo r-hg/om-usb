@@ -1,0 +1,738 @@
+{
+  "meta": {
+    "firmware_target": "E-P7 1.1"
+  },
+  "pages": [
+    {
+      "page_key": "80",
+      "title": "Shooting Menu 1",
+      "rows": [
+        {
+          "id": 10003,
+          "label": "Reset",
+          "danger": true,
+          "danger_reason": "Opens Reset Scope (Full / Basic) confirmation dialog (screen 8/133), wiping camera settings.",
+          "danger_category": "reset"
+        },
+        {
+          "id": 111,
+          "label": "Picture Mode",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 34,
+          "label": "Digital Tele-converter",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 1,
+          "label": "Metering",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 1038,
+          "label": "AF Illuminator",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 650,
+          "label": "Elec. Zoom Speed",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "81",
+      "title": "Shooting Menu 2",
+      "rows": [
+        {
+          "id": 157,
+          "label": "Image Stabilizer",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 650,
+          "label": "Elec. Zoom Speed",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 17,
+          "label": "Flash Comp.",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 605,
+          "label": "Bracketing",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 267,
+          "label": "Multiple Exposure",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 478,
+          "label": "Intrvl. Sh./Time Lapse",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 5011,
+          "label": "Anti-Shock[♦]/Silent[♥]",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 180,
+          "label": "RC Mode",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "82",
+      "title": "Video Menu",
+      "rows": [
+        {
+          "id": 102,
+          "label": "Movie Mic",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 652,
+          "label": "Recording Volume",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 291,
+          "label": "Movie AF Mode",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 826,
+          "label": "Movie Image Stabilizer",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 651,
+          "label": "Movie Elec. Zoom Speed",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 1441,
+          "label": "Video Frame Rate",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 1442,
+          "label": "Video Bit Rate",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "83",
+      "title": "Playback Menu",
+      "rows": [
+        {
+          "id": 3270,
+          "label": "Slideshow",
+          "danger": true,
+          "danger_reason": "Opens the Slideshow page (screen 1202). The PC cannot close it.",
+          "danger_category": "no_way_back"
+        },
+        {
+          "id": 89,
+          "label": "Rotate",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3252,
+          "label": "Edit",
+          "danger": true,
+          "danger_reason": "Opens Playback Edit (screen 8/131, RAW Data Edit / JPEG Edit / Overlay), writing new image files and modifying the card database.",
+          "danger_category": "card_write"
+        },
+        {
+          "id": 3239,
+          "label": "Print Order",
+          "danger": true,
+          "danger_reason": "Opens Print Order (screen 8/138), writing DPOF print-order files onto the SD card.",
+          "danger_category": "card_write"
+        },
+        {
+          "id": 3321,
+          "label": "Reset Protect",
+          "danger": true,
+          "danger_reason": "Opens Reset Protect confirmation (screen 8/132, Yes / No), removing write-protection flags from all images on the card.",
+          "danger_category": "card_erase_flags"
+        },
+        {
+          "id": 3554,
+          "label": "Reset share Order",
+          "danger": true,
+          "danger_reason": "Opens Reset share Order confirmation (screen 8/167, Yes / No), clearing share-order metadata across all images on the card.",
+          "danger_category": "card_erase_flags"
+        },
+        {
+          "id": 3551,
+          "label": "Device Connection",
+          "danger": true,
+          "danger_reason": "Opens Device Connection (screen 8/134), initiating Wi-Fi/Bluetooth smartphone pairing and changing radio/connection mode.",
+          "danger_category": "wifi_bt_pairing"
+        }
+      ]
+    },
+    {
+      "page_key": "84",
+      "title": "Custom Menu",
+      "rows": [
+        {
+          "id": 3324,
+          "label": "A. AF/MF",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3325,
+          "label": "B. Button/Dial",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3326,
+          "label": "C1. Disp/Beep/PC",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 5067,
+          "label": "C2. Disp/Beep/PC",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3327,
+          "label": "D1. Exp/ISO/BULB",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 5068,
+          "label": "D2. Exp/ISO/BULB",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3328,
+          "label": "E. Flash Custom",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3329,
+          "label": "F. Quality/WB/Color",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3330,
+          "label": "G. Record",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3332,
+          "label": "H. Utility",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "86",
+      "title": "Setup Menu",
+      "rows": [
+        {
+          "id": 5099,
+          "label": "Card Setup",
+          "danger": true,
+          "danger_reason": "Opens Card Setup (All Erase / Format, screens 8/3, 8/4, 8/6 via 0x60ddc486), formatting the SD card or erasing all images.",
+          "danger_category": "card_format_erase"
+        },
+        {
+          "id": 20,
+          "label": "Date/Time",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3009,
+          "label": "Language",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 31,
+          "label": "Monitor Adjust",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 19,
+          "label": "Rec View",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 5008,
+          "label": "Wi-Fi/Bluetooth Settings",
+          "danger": true,
+          "danger_reason": "Opens Wi-Fi/Bluetooth Settings subpage (page 69, 2CNL 97) containing wireless radio, pairing, password, and connection reset controls.",
+          "danger_category": "wifi_bt_gateway"
+        },
+        {
+          "id": 3290,
+          "label": "Firmware",
+          "danger": true,
+          "danger_reason": "Opens Firmware version screen (screen 8/129), which is the gateway to hidden Service/Factory mode and firmware update state.",
+          "danger_category": "firmware_service"
+        }
+      ]
+    },
+    {
+      "page_key": "27",
+      "title": "Bracketing",
+      "rows": [
+        {
+          "id": 860,
+          "label": "Focus BKT",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "139",
+      "title": "Focus BKT",
+      "rows": [
+        {
+          "id": 862,
+          "label": "Set number of shots",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 865,
+          "label": "Set focus differential",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 1086,
+          "label": "Flash Charge Time",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "87",
+      "title": "A. AF/MF",
+      "rows": [
+        {
+          "id": 65,
+          "label": "AEL/AFL",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 241,
+          "label": "Face Priority",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 5009,
+          "label": "MF Assist",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 81,
+          "label": "Reset Lens",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "90",
+      "title": "B. Button/Dial",
+      "rows": [
+        {
+          "id": 3476,
+          "label": "Button Function",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 1465,
+          "label": "Play/OK Function",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 37,
+          "label": "Dial Function",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "91",
+      "title": "C1. Disp/Beep/PC",
+      "rows": [
+        {
+          "id": 3452,
+          "label": "Control Settings",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3390,
+          "label": "Info Settings",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 36,
+          "label": "Live View Boost",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 460,
+          "label": "Flicker Reduction",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 155,
+          "label": "Displayed Grid",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 566,
+          "label": "Peaking Color",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "92",
+      "title": "C2. Disp/Beep/PC",
+      "rows": [
+        {
+          "id": 1043,
+          "label": "Beep",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 3447,
+          "label": "HDMI",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 82,
+          "label": "USB Mode",
+          "danger": true,
+          "danger_reason": "Opens USB Mode inline picker (Auto / Storage / MTP); switching away from Auto/MTP breaks PC live-USB control.",
+          "danger_category": "usb_control_break"
+        }
+      ]
+    },
+    {
+      "page_key": "93",
+      "title": "D1. Exp/ISO/BULB",
+      "rows": [
+        {
+          "id": 273,
+          "label": "Exposure Shift",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 112,
+          "label": "ISO-Auto Set",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 143,
+          "label": "Noise Filter",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 35,
+          "label": "Noise Reduct.",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "94",
+      "title": "D2. Exp/ISO/BULB",
+      "rows": [
+        {
+          "id": 173,
+          "label": "Bulb/Time Timer",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 435,
+          "label": "Live Bulb",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 436,
+          "label": "Live Time",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 648,
+          "label": "Composite Settings",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "97",
+      "title": "E. Flash Custom",
+      "rows": [
+        {
+          "id": 114,
+          "label": "X-Sync.",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 174,
+          "label": "Slow Limit",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 113,
+          "label": "Flash Comp. + Exp. Comp.",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 317,
+          "label": "Flash + WB",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "100",
+      "title": "F. Quality/WB/Color",
+      "rows": [
+        {
+          "id": 234,
+          "label": "Image Quality Set",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 9,
+          "label": "WB",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 428,
+          "label": "WB Auto Keep Warm Color",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 60,
+          "label": "Color Space",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "101",
+      "title": "G. Record",
+      "rows": [
+        {
+          "id": 21,
+          "label": "File Name",
+          "danger": true,
+          "danger_reason": "Opens File Name inline picker (Auto / Reset); choosing Reset resets DCF numbering and can desync card/runner photo tracking.",
+          "danger_category": "card_naming_reset"
+        },
+        {
+          "id": 3320,
+          "label": "Edit Filename",
+          "danger": true,
+          "danger_reason": "Opens Edit Filename (sRGB / AdobeRGB -> screens 8/94, 8/95), changing the DCF filename prefix expected by PC tools.",
+          "danger_category": "card_naming_write"
+        },
+        {
+          "id": 3478,
+          "label": "Copyright Settings",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    },
+    {
+      "page_key": "104",
+      "title": "H. Utility",
+      "rows": [
+        {
+          "id": 3254,
+          "label": "Pixel Mapping",
+          "danger": true,
+          "danger_reason": "Opens Pixel Mapping inline confirmation ('Start' -> screen 3/8), running sensor defect remapping and writing calibration flash.",
+          "danger_category": "pixel_mapping"
+        },
+        {
+          "id": 3420,
+          "label": "Level Adjust",
+          "danger": true,
+          "danger_reason": "Opens Level Adjust (screen 8/105, Reset / Adjust), overwriting or resetting the camera's 2-axis spirit-level calibration.",
+          "danger_category": "calibration_write"
+        },
+        {
+          "id": 426,
+          "label": "Touchscreen Settings",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 32,
+          "label": "Sleep",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        },
+        {
+          "id": 5060,
+          "label": "Certification",
+          "danger": false,
+          "danger_reason": null,
+          "danger_category": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,463 @@
+{
+ "format": 2,
+ "project": "om-usb",
+ "release": "U5f",
+ "protocol": 2,
+ "marker": "553B",
+ "body": "ep7-11",
+ "camera": "Olympus PEN E-P7, firmware 1.1 with om-usb U5f",
+ "cwd": "The folder that contains AGENTS.md and PC",
+ "guide": "automation/README.md",
+ "rules": "AGENTS.md",
+ "profile": "PC/bodies/ep7-11/profile.json",
+ "runtime": "Windows x64, 64-bit Python 3.8 or later, Pillow and NumPy (PC/requirements.txt)",
+ "self_check": {
+  "argv": [
+   "python",
+   "-B",
+   "automation/check_mock.py"
+  ],
+  "camera": false,
+  "seconds": 10,
+  "stdout": "one JSON line",
+  "schema": "automation/check.schema.json",
+  "pass": {
+   "exit": 0,
+   "ok": true,
+   "stage": "complete"
+  }
+ },
+ "start": {
+  "simulator": {
+   "argv": [
+    "python",
+    "-B",
+    "PC/run.py",
+    "mock",
+    "serve",
+    "--port",
+    "8790"
+   ],
+   "camera": false,
+   "runs_until_stopped": true
+  },
+  "app": {
+   "argv": [
+    "python",
+    "-B",
+    "PC/run.py",
+    "twin"
+   ],
+   "camera": true,
+   "runs_until_stopped": true,
+   "url": "http://127.0.0.1:8790"
+  }
+ },
+ "client": {
+  "argv": [
+   "python",
+   "-B",
+   "automation/client.py"
+  ],
+  "needs": "the simulator or the app running",
+  "option": "--url http://127.0.0.1:PORT",
+  "stdout": "one JSON line",
+  "exit": {
+   "0": "worked",
+   "1": "refused or failed",
+   "2": "nothing is running at that address"
+  },
+  "subcommands": {
+   "state": "short status. simulated=true means no real camera",
+   "cmd NAME [ARGS]": "one command",
+   "run SCRIPT [--repeat N]": "script from the app's list, waits for the end",
+   "wait KEY=VALUE [--seconds N]": "wait for a state value",
+   "frame FILE": "save the current picture"
+  },
+  "commands": {
+   "status": [],
+   "connect": [],
+   "handback": [],
+   "shoot": [],
+   "get_photos": [],
+   "key": [
+    "NAME",
+    "[MS]"
+   ],
+   "down": [
+    "NAME"
+   ],
+   "up": [
+    "NAME"
+   ],
+   "dial": [
+    "front|rear",
+    "STEPS"
+   ],
+   "get": [
+    "SID"
+   ],
+   "set": [
+    "SID",
+    "VALUE"
+   ],
+   "recover": []
+  },
+  "real_camera": "cmd and run are refused unless --camera is added"
+ },
+ "http": {
+  "base": "http://127.0.0.1:8790",
+  "get": [
+   "/api/state",
+   "/api/scripts",
+   "/api/frame.jpg",
+   "/api/photo.jpg",
+   "/api/events"
+  ],
+  "post_header": {
+   "X-Twin": "1",
+   "Content-Type": "application/json"
+  },
+  "post": {
+   "/api/cmd": {
+    "cmd": "key",
+    "args": [
+     "MENU"
+    ]
+   },
+   "/api/run": {
+    "script": "hold.ep7",
+    "repeat": 1
+   },
+   "/api/snap": {},
+   "/api/liveview": {
+    "on": true
+   },
+   "/api/notes": {
+    "on": false
+   }
+  }
+ },
+ "script": {
+  "parser": "PC/bodies/ep7-11/twin/script.py",
+  "folder": "PC/bodies/ep7-11/twin/scripts",
+  "examples": {
+   "hold.ep7": "simulator or camera",
+   "menu_walk.ep7": "simulator or camera",
+   "first_photo.ep7": "takes a real photo on a camera",
+   "controls.ep7": "simulator only",
+   "all_buttons.ep7": "simulator or camera",
+   "menu_rows.ep7": "simulator or camera: opens every allowed menu row, chooses nothing"
+  },
+  "check": [
+   "python",
+   "-B",
+   "PC/run.py",
+   "mock",
+   "check",
+   "SCRIPT"
+  ],
+  "simulator": [
+   "python",
+   "-B",
+   "PC/run.py",
+   "mock",
+   "run",
+   "SCRIPT",
+   "--repeat",
+   "3",
+   "--fast",
+   "--no-learn"
+  ],
+  "camera": [
+   "python",
+   "-B",
+   "PC/run.py",
+   "runner",
+   "SCRIPT",
+   "--repeat",
+   "10",
+   "--no-learn"
+  ],
+  "words": [
+   "key",
+   "keys",
+   "down",
+   "up",
+   "half",
+   "dial",
+   "wait",
+   "snap",
+   "expect",
+   "get",
+   "set",
+   "mode",
+   "shot",
+   "connect",
+   "handback",
+   "get_photos",
+   "enter",
+   "leave",
+   "release",
+   "recover",
+   "status",
+   "tab",
+   "walk"
+  ],
+  "refused": [
+   "mode",
+   "key PLAY"
+  ],
+  "old_names": {
+   "enter": "connect",
+   "leave": "handback"
+  },
+  "results": {
+   "summary.json": "automation/summary.schema.json",
+   "steps.jsonl": "automation/step.schema.json"
+  },
+  "menu_steps": {
+   "tab": "tab PAGE: 80, 81, 82, 83, 84 or 86",
+   "walk": "walk [look|open|deep] [PAGE ...]: look = move only, open = open and leave each allowed row, deep = sub-pages too. Writes walk-*.json in the run folder",
+   "when": "only on custom firmware, menus that do not match, or a port"
+  }
+ },
+ "helper": {
+  "argv": [
+   "python",
+   "-B",
+   "PC/run.py",
+   "helper"
+  ],
+  "camera": true,
+  "needs": "the app closed and a paired camera",
+  "commands": [
+   "status",
+   "connect",
+   "enter",
+   "shoot",
+   "handback",
+   "leave",
+   "get-photos",
+   "session",
+   "photos",
+   "release",
+   "recover",
+   "stop",
+   "frame",
+   "stream",
+   "key",
+   "down",
+   "up",
+   "dial",
+   "get",
+   "set",
+   "mode",
+   "snap",
+   "screen_id",
+   "wait_change",
+   "cancel",
+   "ask",
+   "session-table"
+  ],
+  "options": {
+   "shoot": [
+    "--fast",
+    "--verify-reread"
+   ],
+   "get-photos": [
+    "--no-reconnect",
+    "--verify-reread"
+   ],
+   "handback": [
+    "--copy"
+   ],
+   "live view": [
+    "--display both|pc",
+    "--fps auto|15|30"
+   ]
+  },
+  "exit": {
+   "0": "worked",
+   "1": "refused, stopped or failed",
+   "2": "service stopped or wrong use"
+  }
+ },
+ "keys": [
+  "AEL",
+  "AFL",
+  "DOWN",
+  "FN",
+  "HALF",
+  "INFO",
+  "LEFT",
+  "MENU",
+  "OK",
+  "RIGHT",
+  "S1",
+  "SHORTCUT",
+  "UP"
+ ],
+ "settings": {
+  "2": {
+   "name": "exposure compensation",
+   "settable": false
+  },
+  "3": {
+   "name": "aperture",
+   "settable": true
+  },
+  "4": {
+   "name": "shutter",
+   "settable": true
+  },
+  "6": {
+   "name": "ISO",
+   "settable": true
+  },
+  "9": {
+   "name": "white balance",
+   "settable": false
+  },
+  "24": {
+   "name": "shooting mode",
+   "settable": false
+  },
+  "111": {
+   "name": "picture mode",
+   "settable": false
+  },
+  "290": {
+   "name": "stills AF",
+   "settable": false
+  },
+  "3281": {
+   "name": "drive",
+   "settable": false
+  },
+  "658": {
+   "name": "focus stacking",
+   "settable": false
+  },
+  "865": {
+   "name": "focus differential",
+   "settable": false
+  }
+ },
+ "screens": {
+  "shooting": "0108",
+  "menu": "1102",
+  "mtp": "0105"
+ },
+ "launcher": {
+  "argv": [
+   "python",
+   "-B",
+   "PC/run.py"
+  ],
+  "commands": {
+   "setup": "ask where photos go and pair the camera. setup --status is read-only",
+   "check": "offline installation check",
+   "demo": "short simulated run",
+   "mock": "simulator",
+   "bind": "pair by serial",
+   "notes": "detailed notes on or off",
+   "twin": "the app, real camera",
+   "runner": "script on the real camera",
+   "helper": "terminal commands, real camera",
+   "session-table": "table from a finished run's log"
+  }
+ },
+ "open_the_camera": [
+  "run.py twin",
+  "run.py runner",
+  "run.py helper"
+ ],
+ "run_folders": "%LOCALAPPDATA%/CameraUSB/ep7-11/U5",
+ "firmware": {
+  "identify": [
+   "python",
+   "-B",
+   "checks/firmware_fit.py",
+   "FILE"
+  ],
+  "build": [
+   "python",
+   "-B",
+   "firmware/build.py",
+   "OFFICIAL",
+   "--write"
+  ],
+  "merge": [
+   "python",
+   "-B",
+   "firmware/merge.py",
+   "CUSTOM",
+   "OFFICIAL",
+   "--out",
+   "NEW_FOLDER"
+  ],
+  "guide": "docs/FIRMWARE-INTEGRATION.md"
+ },
+ "port": {
+  "find": [
+   "python",
+   "-B",
+   "checks/find_anchors.py",
+   "EP7_OFFICIAL",
+   "OTHER_OFFICIAL",
+   "--out",
+   "FILE.json"
+  ],
+  "new_body": [
+   "python",
+   "-B",
+   "PC/new_body.py",
+   "create",
+   "ID",
+   "--name",
+   "NAME",
+   "--firmware",
+   "VERSION",
+   "--vid",
+   "HEX"
+  ],
+  "open_firmware": [
+   "python",
+   "-B",
+   "firmware/pack.py",
+   "unpack",
+   "OFFICIAL",
+   "MAIN.bin"
+  ],
+  "close_firmware": [
+   "python",
+   "-B",
+   "firmware/pack.py",
+   "pack",
+   "OFFICIAL",
+   "CHANGED_MAIN.bin",
+   "OUT.pkg"
+  ],
+  "guide": "docs/PORTING.md"
+ },
+ "tested": "docs/CAMERA-ACCEPTANCE.md",
+ "version": "1.0",
+ "look_at_the_screen": {
+  "picture": [
+   "python",
+   "-B",
+   "automation/client.py",
+   "frame",
+   "now.jpg"
+  ],
+  "position": [
+   "python",
+   "-B",
+   "automation/client.py",
+   "state"
+  ],
+  "loop": "picture, position, one key, repeat",
+  "guide": "automation/README.md part 4"
+ }
+}

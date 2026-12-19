@@ -1,0 +1,51 @@
+{
+  "protocol": 2,
+  "release": "U5",
+  "markers": {
+    "0x5535": {
+      "protocol": 2,
+      "release": "U5"
+    },
+    "0x5536": {
+      "protocol": 2,
+      "release": "U5a"
+    },
+    "0x5537": {
+      "protocol": 2,
+      "release": "U5b"
+    },
+    "0x5538": {
+      "protocol": 2,
+      "release": "U5c"
+    },
+    "0x5539": {
+      "protocol": 2,
+      "release": "U5d"
+    },
+    "0x553A": {
+      "protocol": 2,
+      "release": "U5e",
+      "focus_boxes": true
+    },
+    "0x553B": {
+      "protocol": 2,
+      "release": "U5f",
+      "focus_boxes": true
+    }
+  },
+  "older_markers": [
+    "0x5534",
+    "0x5533",
+    "0x5532"
+  ],
+  "older_firmware_message": "This camera is running older om-usb firmware (protocol 1); flash U5 (protocol 2) firmware before connecting.",
+  "firmware_hashes": {
+    "U5": "c1513abcee172de64ed71a66f83e64e72b242501202580f60fe13a4e6bb7f27e",
+    "U5a": "1c9ecffe84a011a14582ae9ae8a77a31f0849ce915519115dadfbf030cdb7461",
+    "U5b": "eba70cd9f1cca4ab6a56c5e5e179e2a7516f55d96e8128d07994ccedb9e9c7ef",
+    "U5c": "d96e52a17e7804f02ae31424dc040d6a7d09cd6fee64f80ed838670dfda7686b",
+    "U5d": "50fc8b0f7c97840f4aa98eab4d368518ee1f2790a4b61c1b09c882a5e930f938",
+    "U5e": "74d2352e0b69dfc945e2c8ed8a83a45d1a42c01f263e036a96ccec4ead064a9d",
+    "U5f": "06bede5cb480c15456a73e118e6941cbee12b1082745999e0df555a0326c3649"
+  }
+}

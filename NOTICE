@@ -1,0 +1,20 @@
+om-usb
+Copyright 2026 om-usb contributors
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+This product includes work from Caduceus, firmware patches for the Olympus
+PEN E-P7.
+Copyright 2026 cakelesscoder
+https://github.com/cakelesscoder/caduceus-ep7
+Licensed under the Apache License, Version 2.0. See LICENSE.
+
+What is included and changed: four SDK isolation edits, 15 bytes in all, are
+kept as they are in firmware/edits.json and used by a standalone USB
+controller. The names of some stock routines in firmware/listing.txt come
+from the Caduceus atlas. Nothing else from Caduceus is included.
+
+No manufacturer firmware is distributed. The builder works on the official
+download that you supply.
+
+Independent work, not affiliated with or endorsed by any camera maker.
+Provided without warranty.

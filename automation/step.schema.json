@@ -1,0 +1,82 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Script step (one line of steps.jsonl)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "iteration",
+    "index",
+    "line",
+    "ok",
+    "detail",
+    "ms",
+    "time"
+  ],
+  "properties": {
+    "iteration": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "line": {
+      "type": "string",
+      "minLength": 1
+    },
+    "ok": {
+      "type": "boolean"
+    },
+    "detail": {
+      "type": "string"
+    },
+    "ms": {
+      "type": "number",
+      "minimum": 0
+    },
+    "time": {
+      "type": "number",
+      "description": "Unix timestamp in seconds"
+    },
+    "result": {
+      "type": "string",
+      "minLength": 1
+    },
+    "screen": {
+      "type": "string"
+    },
+    "files": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "index": {
+          "const": 0
+        },
+        "line": {
+          "const": "(auto) enter"
+        }
+      }
+    },
+    {
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1
+        }
+      },
+      "required": [
+        "result",
+        "screen",
+        "files"
+      ]
+    }
+  ],
+  "description": "Index zero is an automatic hold. Positive indexes are script steps within the iteration. Durations are in milliseconds."
+}

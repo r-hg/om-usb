@@ -1,0 +1,22 @@
+# Buttons first, then settings. After `set`, the camera refuses buttons and dials until the hand back.
+connect
+expect screen shooting
+get 24 == 4
+key AEL                        # a lens AF noise only
+expect screen shooting
+key FN                         # opens the Super Control Panel
+expect screen scp
+snap panel
+key S1                         # this sample is for the simulator; on a camera run all_buttons.ep7
+expect screen shooting
+set 3 430                      # f/4.5: the camera's own number for it is 1113
+get 3 == 1113
+set 4 166                      # 1/60 s: the camera's own number is 1536
+get 4 == 1536
+set 6 400                      # ISO 400
+get 6 == 400
+snap exposure
+handback                       # the camera puts the original exposure back
+connect
+get 6 == 0                     # ISO is back on AUTO
+handback
