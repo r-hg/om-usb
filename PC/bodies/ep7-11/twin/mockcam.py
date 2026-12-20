@@ -365,6 +365,7 @@ class MockCamera:
         self.watchdog_seen = self.clock()
         self.session_reads = 0
         self.shoot_actions = 0
+        self.turning_down = None
         # fault injection and tallies
         self.inj = {}
         self.busy = []
@@ -541,6 +542,11 @@ class MockCamera:
             self._changed()
 
     def _status_line(self):
+        if self.turning_down:                       # as logged on the camera: one look with the request waiting, then the reason
+            self.turning_down[1] -= 1
+            if not self.turning_down[1]:
+                self.w[16], self.w[42:44] = 0, list(self.turning_down[0])
+                self.turning_down = None
         w = list(self.w)
         marker = (int(self.inj['older_marker']) << 16) if 'older_marker' in self.inj else self.MARKER[self.profile]
         sel = w[39] | marker
@@ -720,6 +726,10 @@ class MockCamera:
             if w[37] != SID['shooting'] or self.exposing or self.body_key_down:
                 return self._refuse(73 if self.body_key_down else 76, w[37])
             self.shoot_actions += 1
+            if 'turn_down' in self.inj:             # accepted, then turned down by the camera's own check: (gate, observed)
+                self.turning_down = [self.inj.pop('turn_down'), 2]
+                w[16] = 3
+                return self._admit()
             lose = bool(self.inj.pop('lose_shoot_reply', None))
             out = self._begin_shoot(source=1)
             if lose:

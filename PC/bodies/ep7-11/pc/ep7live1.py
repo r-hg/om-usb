@@ -194,10 +194,14 @@ def tag(array,n):return array[n] if 0<=n<len(array) else 'unknown '+str(n)
 def explain(g,x):
  # 116 with a setting number instead of a screen: that setting was changed with `set`. The camera then takes no key or dial until hand back.
  if g==116 and x in(3,4,6):return '%s was changed from the PC, so the camera takes no button or dial presses until Hand back, which puts the old value back (gate 116, observed %08X)'%({3:'Aperture',4:'Shutter speed',6:'ISO'}[x],x)
+ # 128 answers a shutter press: the firmware couldn't work out how many files this kind of photo makes, so it doesn't start it.
+ if g==128:return 'this firmware can\'t start a photo from the PC with the camera\'s present drive or bracketing (BKT) setting (gate 128, observed %08X)'%x
  return '%s (gate %d, observed %08X)'%(tag(GATES,g),g,x)
 
 MENU_OPEN_LINE='Menu open on the camera. Live view returns when it closes.'
 NO_PHOTO='The shutter button was pressed, but no new photo was recorded. The camera may not have found focus. Not pressed again.'
+# The camera first accepts the request, then checks it. If it says no there, words 42/43 hold the reason and nothing is saved.
+TURNED_DOWN='The camera turned this photo down, so none was taken: %s. Not pressed again.'
 SAVING_SHORT='Saving\u2026'
 def saving_line(elapsed_s):
  if elapsed_s>=10.0:
@@ -865,6 +869,10 @@ class Session:
    print('GOT_PHOTOS '+json.dumps(manifest,sort_keys=True))
   return 0
 
+ def turned_down(self,r):
+  self.log_event('shoot_turned_down',gate=r[42],obs=r[43])
+  self.refuse_at(r,TURNED_DOWN%explain(*r[42:44]))
+
  def shoot_once(self,v,*,fast_copy=False,verify_reread=False,save_timeout=120.0,wait=True):
   """Send ONE shutter press (op 3). NEVER repeats op 3, whatever happens to the reply.
   Shows 'Saving...' only while the camera says saving, adding elapsed time after 10 s."""
@@ -913,6 +921,14 @@ class Session:
    except Exception as exc:
     self.log_event('shoot_sent_read_failed',error=str(exc))
     info=None
+   if not (info and info['saving']):
+    try:
+     until=time.monotonic()+.5                  # the camera's own check takes well under 0.1 s
+     r=self.status()
+     while r[16] and time.monotonic()<until:time.sleep(.02);r=self.status()
+    except Exception as exc:
+     self.log_event('shoot_sent_read_failed',error=str(exc));r=None
+    if r and not r[16] and r[4]==2 and r[42]:self.turned_down(r)
    print('Shutter sent once.'+(' '+SAVING_SHORT if info and info['saving'] else ''),flush=True)
    if info:print('SESSION '+json.dumps(info,sort_keys=True))
    return 0
@@ -941,6 +957,7 @@ class Session:
     time.sleep(.05 if (now_m-save_started_host)<2.0 else .2)
     continue
    if r[4]==2 and r[9]==1 and r[8]==3:
+    if r[42] and not r[16] and save_started_host is None:self.turned_down(r)
     # The press is only queued until word 16 clears; phase 3 can follow a moment later.
     if r[16] or (save_started_host is None and now_m-started<1.5):
      time.sleep(.05)
@@ -948,6 +965,7 @@ class Session:
      continue
     info=self.read_session_block(step='shoot-done')
     if saved_before is not None and info['files_saved']==saved_before:
+     if r[42]:self.turned_down(r)
      print('SESSION '+json.dumps(info,sort_keys=True))
      print(NO_PHOTO)
      return 1

@@ -22,6 +22,16 @@ class PhotosAndSettings(unittest.TestCase):
         r=self.e.shot();self.assertEqual((False,False),(r.ok,r.refused),r.reason);self.assertIn('no new photo was recorded',r.reason);self.assertNotIn('SESSION',r.reason)
         self.assertEqual(1,self.cam.shoot_actions)  # never pressed again by itself
         r=self.e.shot();self.assertTrue(r.ok,r.reason);self.assertEqual(2,self.cam.shoot_actions)
+    def test_a_photo_the_camera_turns_down_gives_its_reason(self):
+        for wait in (True,False):                   # a script, then the app's own Shoot button
+            self.cam.inj['turn_down']=(128,5);n=self.cam.shoot_actions;saved=len(self.cam.photos_taken)   # as a real camera answered
+            r=self.e.shot(wait=wait);self.assertEqual((False,True,True,128),(r.ok,r.refused,r.sent,r.extra.get('gate')),r.reason)
+            self.assertIn('turned this photo down',r.reason);self.assertIn('bracketing (BKT)',r.reason);self.assertNotIn('focus',r.reason)
+            self.assertEqual((n+1,saved),(self.cam.shoot_actions,len(self.cam.photos_taken)))   # pressed once, nothing saved
+            r=self.e.shot(wait=wait);self.assertTrue(r.ok,r.reason)                             # the old reason doesn't stick to the next photo
+    def test_any_other_reason_is_named_too(self):
+        self.cam.inj['turn_down']=(85,0)
+        r=self.e.shot();self.assertTrue(r.refused);self.assertIn('turned this photo down',r.reason);self.assertIn('host deadline (gate 85',r.reason)
     def test_after_set_photos_work_buttons_do_not(self):
         before=self.e.get(6).value
         self.assertTrue(self.e.set(6,400).ok);self.assertEqual('400',str(self.e.get(6).value))
